@@ -645,9 +645,10 @@ Computer Science Student | Cybersecurity & AI Enthusiast
 
 CONTACT
 -------
-Email:    abdelrahman.farid@example.com
+WhatsApp: +20 114 932 6328
 LinkedIn: linkedin.com/in/abdelrahman-farid
-GitHub:   github.com/abdelrahman-farid
+GitHub:   github.com/iabdo41a-bit
+Facebook: facebook.com/100071206624489
 
 PROFILE
 -------
@@ -720,7 +721,7 @@ console.log(
     'color: #00d4ff; font-size: 18px; font-weight: bold;'
 );
 console.log(
-    '%cLooking at the code? I like that.\nLet\'s connect: abdelrahman.farid@example.com',
+    '%cLooking at the code? I like that.\nLet\'s connect: WhatsApp +20 114 932 6328',
     'color: #ffd700; font-size: 13px;'
 );
 console.log(
