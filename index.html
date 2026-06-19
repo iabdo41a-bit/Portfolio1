@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ========== META & SEO ========== -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>Abdelrahman Farid | Computer Science • Cybersecurity & AI Portfolio</title>
+    <meta name="title" content="Abdelrahman Farid | Computer Science • Cybersecurity & AI Portfolio" />
+    <meta name="description" content="Portfolio of Abdelrahman Farid — Computer Science student passionate about Cybersecurity, Artificial Intelligence, Cloud Computing, and DevOps. Explore projects, certifications, and skills." />
+    <meta name="keywords" content="Abdelrahman Farid, Computer Science, Cybersecurity, AI, Machine Learning, Cloud, DevOps, Portfolio, Web Developer" />
+    <meta name="author" content="Abdelrahman Farid" />
+    <meta name="theme-color" content="#0a0a0f" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="" />
+    <meta property="og:title" content="Abdelrahman Farid | Cybersecurity & AI Portfolio" />
+    <meta property="og:description" content="Computer Science student passionate about Cybersecurity, AI, Cloud & DevOps." />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Abdelrahman Farid | Cybersecurity & AI Portfolio" />
+    <meta property="twitter:description" content="Computer Science student passionate about Cybersecurity, AI, Cloud & DevOps." />
+
+    <!-- ========== FAVICON ========== -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%94%8D%3C/text%3E%3C/svg%3E" />
+
+    <!-- ========== FONTS & ICONS ========== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- ========== STYLESHEET ========== -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- =========================================
+         LOADING SCREEN
+    ========================================== -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="loader-bracket">&lt;</span>
+                <span class="loader-name">AF</span>
+                <span class="loader-bracket">/&gt;</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+            <p class="loader-text">Initializing secure environment...</p>
+        </div>
+    </div>
+
+    <!-- =========================================
+         ANIMATED BACKGROUND (Grid + Particles)
+    ========================================== -->
+    <div class="bg-grid"></div>
+    <canvas id="particles-canvas"></canvas>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- =========================================
+         NAVIGATION BAR
+    ========================================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">Abdelrahman</span>
+                <span class="logo-dot">.</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a></li>
+                    <li><a href="#skills" class="nav-link"><i class="fas fa-code"></i> Skills</a></li>
+                    <li><a href="#certifications" class="nav-link"><i class="fas fa-award"></i> Certifications</a></li>
+                    <li><a href="#projects" class="nav-link"><i class="fas fa-briefcase"></i> Projects</a></li>
+                    <li><a href="#achievements" class="nav-link"><i class="fas fa-chart-line"></i> Stats</a></li>
+                    <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+                <button class="nav-close" id="nav-close" aria-label="Close menu"><i class="fas fa-times"></i></button>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="nav-toggle" id="nav-toggle" aria-label="Open menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================
+         HERO SECTION
+    ========================================== -->
+    <section class="hero section" id="home">
+        <div class="container hero-container">
+            <div class="hero-content" data-reveal="left">
+                <span class="hero-greeting">// Hello World, I'm</span>
+                <h1 class="hero-name">
+                    <span class="glitch" data-text="Abdelrahman Farid">Abdelrahman Farid</span>
+                </h1>
+                <h2 class="hero-title">
+                    <span class="title-prefix">&gt;_</span>
+                    <span class="typed" id="typed"></span><span class="cursor-blink">|</span>
+                </h2>
+                <p class="hero-description">
+                    A passionate Computer Science student exploring the frontiers of
+                    <span class="text-blue">Cybersecurity</span> and
+                    <span class="text-gold">Artificial Intelligence</span>.
+                    I build secure, intelligent systems and continuously chase the next breakthrough in tech.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary" id="download-cv">
+                        <i class="fas fa-download"></i> Download CV
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                    <a href="#projects" class="btn btn-ghost">
+                        <i class="fas fa-eye"></i> View Projects
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="mailto:abdelrahman.farid@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-reveal="right">
+                <div class="profile-frame">
+                    <div class="profile-ring"></div>
+                    <div class="profile-ring profile-ring-2"></div>
+                    <div class="profile-image-wrap">
+                        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=AbdelrahmanFarid&backgroundColor=0a0a0f&backgroundType=solid&radius=50"
+                             alt="Abdelrahman Farid"
+                             class="profile-image"
+                             onerror="this.src='https://api.dicebear.com/7.x/initials/svg?seed=AF&backgroundColor=0a0a0f'" />
+                    </div>
+                    <div class="profile-status">
+                        <span class="status-dot"></span> Available for opportunities
+                    </div>
+                </div>
+
+                <div class="floating-tag tag-1"><i class="fas fa-shield-halved"></i> Security</div>
+                <div class="floating-tag tag-2"><i class="fas fa-brain"></i> AI</div>
+                <div class="floating-tag tag-3"><i class="fas fa-cloud"></i> Cloud</div>
+                <div class="floating-tag tag-4"><i class="fas fa-code"></i> Dev</div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down" aria-label="Scroll down">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+            <span class="scroll-text">Scroll Down</span>
+        </a>
+    </section>
+
+    <!-- =========================================
+         ABOUT SECTION
+    ========================================== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// 01. About Me</span>
+                <h2 class="section-title">Who I <span class="text-gradient">Am</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text" data-reveal="left">
+                    <p class="about-lead">
+                        I'm a <span class="text-blue">Computer Science student</span> driven by curiosity and a relentless
+                        passion for technology.
+                    </p>
+                    <p>
+                        My focus spans across <span class="text-gold">Cybersecurity</span>, <span class="text-blue">Artificial Intelligence</span>,
+                        Networking, Cloud Computing, and DevOps. I love dissecting complex systems, understanding how
+                        they work under the hood, and building solutions that are both secure and intelligent.
+                    </p>
+                    <p>
+                        I believe in continuous learning — every certification, every project, every late-night debugging
+                        session is a step forward. My goal is to contribute to building a safer, smarter digital world.
+                    </p>
+
+                    <div class="about-info">
+                        <div class="info-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <span>Education</span>
+                                <strong>Computer Science Student</strong>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>Focus Areas</span>
+                                <strong>Security, AI, Cloud, DevOps</strong>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-fire"></i>
+                            <div>
+                                <span>Mindset</span>
+                                <strong>Learn. Build. Secure.</strong>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <span>Status</span>
+                                <strong>Open to Opportunities</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual" data-reveal="right">
+                    <div class="terminal">
+                        <div class="terminal-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="terminal-title">abdelrahman@cyber: ~</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p><span class="prompt">$</span> <span class="cmd">whoami</span></p>
+                            <p class="output">abdelrahman_farid</p>
+
+                            <p><span class="prompt">$</span> <span class="cmd">cat profile.json</span></p>
+                            <p class="output">{</p>
+                            <p class="output">&nbsp;&nbsp;"role": "CS Student",</p>
+                            <p class="output">&nbsp;&nbsp;"focus": [</p>
+                            <p class="output">&nbsp;&nbsp;&nbsp;&nbsp;"Cybersecurity",</p>
+                            <p class="output">&nbsp;&nbsp;&nbsp;&nbsp;"Artificial Intelligence",</p>
+                            <p class="output">&nbsp;&nbsp;&nbsp;&nbsp;"Cloud",</p>
+                            <p class="output">&nbsp;&nbsp;&nbsp;&nbsp;"DevOps"</p>
+                            <p class="output">&nbsp;&nbsp;],</p>
+                            <p class="output">&nbsp;&nbsp;"status": "Always learning"</p>
+                            <p class="output">}</p>
+
+                            <p><span class="prompt">$</span> <span class="cmd typing-cursor">_</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         SKILLS SECTION
+    ========================================== -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// 02. Tech Stack</span>
+                <h2 class="section-title">Skills & <span class="text-gradient">Expertise</span></h2>
+                <p class="section-subtitle">A curated toolkit refined through hands-on projects and certifications.</p>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-category" data-reveal="up">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap blue"><i class="fas fa-palette"></i></div>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+                        <div class="skill-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                        <div class="skill-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                    </div>
+                </div>
+
+                <!-- Programming -->
+                <div class="skill-category" data-reveal="up">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap gold"><i class="fas fa-laptop-code"></i></div>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fab fa-java"></i><span>Java</span></div>
+                        <div class="skill-item"><i class="fab fa-microsoft"></i><span>C#</span></div>
+                    </div>
+                </div>
+
+                <!-- Cybersecurity -->
+                <div class="skill-category" data-reveal="up">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap blue"><i class="fas fa-shield-halved"></i></div>
+                        <h3>Cybersecurity</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fas fa-network-wired"></i><span>Network Security</span></div>
+                        <div class="skill-item"><i class="fas fa-user-shield"></i><span>Security Fundamentals</span></div>
+                    </div>
+                </div>
+
+                <!-- AI & Data -->
+                <div class="skill-category" data-reveal="up">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap gold"><i class="fas fa-brain"></i></div>
+                        <h3>AI & Data</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fas fa-robot"></i><span>Artificial Intelligence</span></div>
+                        <div class="skill-item"><i class="fas fa-cogs"></i><span>Machine Learning</span></div>
+                        <div class="skill-item"><i class="fas fa-database"></i><span>Data Science</span></div>
+                        <div class="skill-item"><i class="fas fa-wand-magic-sparkles"></i><span>Generative AI</span></div>
+                    </div>
+                </div>
+
+                <!-- Cloud & DevOps -->
+                <div class="skill-category skill-category-wide" data-reveal="up">
+                    <div class="skill-category-header">
+                        <div class="skill-icon-wrap blue"><i class="fas fa-cloud"></i></div>
+                        <h3>Cloud & DevOps</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fab fa-aws"></i><span>AWS</span></div>
+                        <div class="skill-item"><i class="fas fa-infinity"></i><span>DevOps</span></div>
+                        <div class="skill-item"><i class="fas fa-server"></i><span>Networking</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         CERTIFICATIONS SECTION
+    ========================================== -->
+    <section class="certifications section" id="certifications">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// 03. Achievements</span>
+                <h2 class="section-title">My <span class="text-gradient">Certifications</span></h2>
+                <p class="section-subtitle">Continuous learning, validated by industry-recognized credentials.</p>
+            </div>
+
+            <!-- Search & Filter -->
+            <div class="cert-controls" data-reveal="up">
+                <div class="cert-search">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="cert-search" placeholder="Search certificates..." aria-label="Search certificates" />
+                </div>
+                <div class="cert-filters" id="cert-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="cybersecurity">Cybersecurity</button>
+                    <button class="filter-btn" data-filter="ai">AI & Data</button>
+                    <button class="filter-btn" data-filter="cloud">Cloud</button>
+                    <button class="filter-btn" data-filter="programming">Programming</button>
+                    <button class="filter-btn" data-filter="professional">Professional</button>
+                </div>
+            </div>
+
+            <div class="cert-grid" id="cert-grid">
+                <!-- Certificates are rendered via JS -->
+            </div>
+
+            <p class="cert-empty" id="cert-empty" style="display:none;">
+                <i class="fas fa-search"></i> No certificates match your search.
+            </p>
+        </div>
+    </section>
+
+    <!-- =========================================
+         PROJECTS SECTION
+    ========================================== -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// 04. My Work</span>
+                <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+                <p class="section-subtitle">A selection of projects that showcase my skills and passion.</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" data-reveal="up">
+                    <div class="project-image" style="--grad: linear-gradient(135deg, #00d4ff 0%, #7c3aed 100%);">
+                        <i class="fas fa-user-astronaut project-icon"></i>
+                        <span class="project-tag">Web</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A modern, responsive portfolio showcasing my skills, projects, and certifications. Cyber-AI inspired design with smooth animations.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link" aria-label="View on GitHub">
+                            <i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-reveal="up">
+                    <div class="project-image" style="--grad: linear-gradient(135deg, #ffd700 0%, #ff6b35 100%);">
+                        <i class="fas fa-utensils project-icon"></i>
+                        <span class="project-tag">Web</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Furyia Restaurant Website</h3>
+                        <p>A clean, appetizing website for a restaurant featuring menu browsing, online ordering experience, and a delightful UI.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link" aria-label="View on GitHub">
+                            <i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-reveal="up">
+                    <div class="project-image" style="--grad: linear-gradient(135deg, #00ff88 0%, #00d4ff 100%);">
+                        <i class="fas fa-calendar-check project-icon"></i>
+                        <span class="project-tag">App</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Habits App</h3>
+                        <p>A habit-tracking application that helps users build positive routines through streaks, statistics, and clean UX.</p>
+                        <div class="project-tech">
+                            <span>Java</span><span>OOP</span><span>SQLite</span>
+                        </div>
+                        <a href="#" class="project-link" aria-label="View on GitHub">
+                            <i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" data-reveal="up">
+                    <div class="project-image" style="--grad: linear-gradient(135deg, #7c3aed 0%, #00d4ff 100%);">
+                        <i class="fab fa-java project-icon"></i>
+                        <span class="project-tag">Code</span>
+                    </div>
+                    <div class="project-body">
+                        <h3>Java Learning Projects</h3>
+                        <p>A collection of Java projects demonstrating OOP principles, data structures, algorithms, and problem-solving skills.</p>
+                        <div class="project-tech">
+                            <span>Java</span><span>OOP</span><span>DSA</span>
+                        </div>
+                        <a href="#" class="project-link" aria-label="View on GitHub">
+                            <i class="fab fa-github"></i> View on GitHub <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         ACHIEVEMENTS / COUNTER SECTION
+    ========================================== -->
+    <section class="achievements section" id="achievements">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// 05. In Numbers</span>
+                <h2 class="section-title">My Journey in <span class="text-gradient">Numbers</span></h2>
+            </div>
+
+            <div class="counter-grid">
+                <div class="counter-card" data-reveal="up">
+                    <div class="counter-icon"><i class="fas fa-award"></i></div>
+                    <div class="counter-value" data-target="14">0</div>
+                    <div class="counter-label">Certifications</div>
+                </div>
+                <div class="counter-card" data-reveal="up">
+                    <div class="counter-icon"><i class="fas fa-code-branch"></i></div>
+                    <div class="counter-value" data-target="4">0</div>
+                    <div class="counter-label">Projects</div>
+                </div>
+                <div class="counter-card" data-reveal="up">
+                    <div class="counter-icon"><i class="fas fa-cubes"></i></div>
+                    <div class="counter-value" data-target="15">0</div>
+                    <div class="counter-label">Skills</div>
+                </div>
+                <div class="counter-card" data-reveal="up">
+                    <div class="counter-icon"><i class="fas fa-hourglass-half"></i></div>
+                    <div class="counter-value" data-target="500" data-suffix="+">0</div>
+                    <div class="counter-label">Learning Hours</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         CONTACT SECTION
+    ========================================== -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header" data-reveal="up">
+                <span class="section-tag">// 06. Get In Touch</span>
+                <h2 class="section-title">Let's <span class="text-gradient">Connect</span></h2>
+                <p class="section-subtitle">Open to internships, collaborations, and tech conversations.</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="mailto:abdelrahman.farid@example.com" class="contact-card" data-reveal="up">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Email</h3>
+                    <p>abdelrahman.farid@example.com</p>
+                    <span class="contact-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                </a>
+                <a href="#" class="contact-card" data-reveal="up" target="_blank" rel="noopener">
+                    <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/abdelrahman-farid</p>
+                    <span class="contact-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                </a>
+                <a href="#" class="contact-card" data-reveal="up" target="_blank" rel="noopener">
+                    <div class="contact-icon"><i class="fab fa-github"></i></div>
+                    <h3>GitHub</h3>
+                    <p>github.com/abdelrahman-farid</p>
+                    <span class="contact-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                </a>
+                <a href="#" class="contact-card" data-reveal="up" target="_blank" rel="noopener">
+                    <div class="contact-icon"><i class="fab fa-facebook-f"></i></div>
+                    <h3>Facebook</h3>
+                    <p>facebook.com/abdelrahman.farid</p>
+                    <span class="contact-arrow"><i class="fas fa-arrow-up-right-from-square"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-text">Abdelrahman</span>
+                    <span class="logo-dot">.</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </a>
+                <p>Computer Science student • Cybersecurity & AI Enthusiast</p>
+            </div>
+
+            <div class="footer-socials">
+                <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="mailto:abdelrahman.farid@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <p class="footer-copy">
+                &copy; <span id="year"></span> <strong>Abdelrahman Farid</strong>. Built with
+                <span class="text-blue"><i class="fas fa-heart"></i></span> and clean code.
+            </p>
+        </div>
+    </footer>
+
+    <!-- =========================================
+         CERTIFICATE MODAL
+    ========================================== -->
+    <div class="modal" id="cert-modal" aria-hidden="true">
+        <div class="modal-overlay" data-close-modal></div>
+        <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button class="modal-close" data-close-modal aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-icon" id="modal-icon"></div>
+            <span class="modal-category" id="modal-category"></span>
+            <h3 id="modal-title"></h3>
+            <p class="modal-issuer" id="modal-issuer"></p>
+            <p class="modal-description" id="modal-description"></p>
+            <div class="modal-meta">
+                <span><i class="fas fa-calendar"></i> Issued: <strong id="modal-date">2024</strong></span>
+                <span><i class="fas fa-fingerprint"></i> ID: <strong id="modal-id">AF-000</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script src="script.js"></script>
+</body>
+</html>
